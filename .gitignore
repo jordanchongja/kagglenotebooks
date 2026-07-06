@@ -1,0 +1,4 @@
+# Ignore local competition data
+*/data/
+*.csv
+*.parquet
